@@ -4,8 +4,10 @@ import "./globals.css";
 import { cn } from "@/lib/utils";
 import { SmoothScrollProvider } from "@/components/layout/smooth-scroll-provider";
 import { SiteHeader } from "@/components/layout/site-header";
+import { SiteFooter } from "@/components/layout/site-footer";
 import { MobileBottomNav } from "@/components/layout/mobile-bottom-nav";
 import { WhatsAppFab } from "@/components/layout/whatsapp-fab";
+import { SITE } from "@/lib/site";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -27,13 +29,16 @@ const tiro = Tiro_Devanagari_Sanskrit({
   display: "swap",
 });
 
+const description =
+  "Krishnanjali — a Kerala institution dedicated to Kalakshetra-style Bharathanatyam since 1993. Academy, branches, art forms, and the Dance Collections house of costumes and ornaments — under the guidance of Smt. Preethy Sajeevan.";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE.url),
   title: {
     default: "Krishnanjali — Bharathanatyam Academy & Dance Collections",
     template: "%s · Krishnanjali",
   },
-  description:
-    "Krishnanjali — a Kerala institution dedicated to classical Indian dance since 1993. Kalakshetra-style Bharathanatyam, art forms, costumes & ornaments under the guidance of Smt. Preethy Sajeevan.",
+  description,
   keywords: [
     "Bharathanatyam",
     "Kalakshetra",
@@ -42,14 +47,46 @@ export const metadata: Metadata = {
     "Kerala dance academy",
     "Kunnamkulam",
     "dance costumes",
+    "temple jewellery",
     "Mohiniyattam",
+    "Kuchipudi",
   ],
+  authors: [{ name: SITE.academyName }],
+  creator: SITE.academyName,
+  publisher: SITE.academyName,
+  openGraph: {
+    type: "website",
+    locale: "en_IN",
+    url: SITE.url,
+    title: "Krishnanjali — Where tradition takes form.",
+    description,
+    siteName: SITE.name,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Krishnanjali — Where tradition takes form.",
+    description,
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  alternates: {
+    canonical: SITE.url,
+  },
 };
 
 export const viewport: Viewport = {
   themeColor: "#3a0808",
   width: "device-width",
   initialScale: 1,
+  maximumScale: 5,
 };
 
 export default function RootLayout({
@@ -67,10 +104,11 @@ export default function RootLayout({
         tiro.variable,
       )}
     >
-      <body className="min-h-full font-sans bg-ivory text-ink">
+      <body className="min-h-full font-sans bg-ivory text-ink overflow-x-clip">
         <SmoothScrollProvider>
           <SiteHeader />
-          <main className="min-h-screen pb-16 md:pb-0">{children}</main>
+          <main>{children}</main>
+          <SiteFooter />
           <MobileBottomNav />
           <WhatsAppFab />
         </SmoothScrollProvider>

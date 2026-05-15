@@ -1,6 +1,6 @@
-import type { Variants, Transition, Viewport } from "framer-motion";
+import type { Variants } from "framer-motion";
 
-const ease: Transition["ease"] = [0.22, 1, 0.36, 1];
+const ease = [0.22, 1, 0.36, 1] as const;
 
 export const fadeUp: Variants = {
   hidden: { opacity: 0, y: 24 },
@@ -18,7 +18,7 @@ export const fadeUpContainer: Variants = {
   },
 };
 
-export const viewportOnce: Viewport = {
+export const viewportOnce = {
   once: true,
   margin: "-80px",
-};
+} as const;
