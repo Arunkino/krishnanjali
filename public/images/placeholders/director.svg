@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="#7c1414"/>
+      <stop offset="55%" stop-color="#3a0808"/>
+      <stop offset="100%" stop-color="#1a0606"/>
+    </radialGradient>
+    <linearGradient id="silhouette" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e0b73d" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#a87613" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="vignette" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="800" fill="url(#bg)"/>
+
+  <!-- Faint kolam dots scattered -->
+  <g fill="#e0b73d" fill-opacity="0.12">
+    <circle cx="80" cy="120" r="2"/>
+    <circle cx="120" cy="80" r="1.5"/>
+    <circle cx="520" cy="100" r="2"/>
+    <circle cx="480" cy="140" r="1.5"/>
+    <circle cx="90" cy="680" r="2"/>
+    <circle cx="510" cy="690" r="2"/>
+    <circle cx="150" cy="720" r="1.5"/>
+    <circle cx="450" cy="740" r="1.5"/>
+  </g>
+
+  <!-- Frame -->
+  <rect x="36" y="36" width="528" height="728" fill="none" stroke="#e0b73d" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="48" y="48" width="504" height="704" fill="none" stroke="#e0b73d" stroke-opacity="0.18" stroke-width="0.75"/>
+
+  <!-- Corner kolam motifs -->
+  <g stroke="#e0b73d" stroke-opacity="0.55" fill="none" stroke-width="1.2">
+    <!-- TL -->
+    <g transform="translate(36,36)">
+      <path d="M 0 28 L 28 0"/>
+      <path d="M 0 14 L 14 0"/>
+      <circle cx="14" cy="14" r="3"/>
+      <circle cx="14" cy="14" r="1" fill="#e0b73d" fill-opacity="0.6" stroke="none"/>
+    </g>
+    <!-- TR -->
+    <g transform="translate(564,36) scale(-1,1)">
+      <path d="M 0 28 L 28 0"/>
+      <path d="M 0 14 L 14 0"/>
+      <circle cx="14" cy="14" r="3"/>
+      <circle cx="14" cy="14" r="1" fill="#e0b73d" fill-opacity="0.6" stroke="none"/>
+    </g>
+    <!-- BL -->
+    <g transform="translate(36,764) scale(1,-1)">
+      <path d="M 0 28 L 28 0"/>
+      <path d="M 0 14 L 14 0"/>
+      <circle cx="14" cy="14" r="3"/>
+      <circle cx="14" cy="14" r="1" fill="#e0b73d" fill-opacity="0.6" stroke="none"/>
+    </g>
+    <!-- BR -->
+    <g transform="translate(564,764) scale(-1,-1)">
+      <path d="M 0 28 L 28 0"/>
+      <path d="M 0 14 L 14 0"/>
+      <circle cx="14" cy="14" r="3"/>
+      <circle cx="14" cy="14" r="1" fill="#e0b73d" fill-opacity="0.6" stroke="none"/>
+    </g>
+  </g>
+
+  <!-- Dancer silhouette in araimandi pose -->
+  <g fill="url(#silhouette)" transform="translate(300,420)">
+    <!-- Head with hair bun -->
+    <ellipse cx="0" cy="-150" rx="32" ry="38"/>
+    <ellipse cx="0" cy="-185" rx="22" ry="14"/>
+    <!-- Neck -->
+    <rect x="-8" y="-115" width="16" height="14"/>
+    <!-- Torso (saree triangular bodice) -->
+    <path d="M -42 -101 Q -50 -50 -60 30 L -30 35 L -30 -80 Q -30 -90 -22 -98 L 22 -98 Q 30 -90 30 -80 L 30 35 L 60 30 Q 50 -50 42 -101 Z"/>
+    <!-- Arms in shoulder mudra (extended sideways, elbows bent down) -->
+    <path d="M -42 -95 Q -80 -85 -95 -45 Q -100 -20 -88 0 L -78 -5 Q -82 -25 -72 -50 Q -60 -75 -38 -82 Z"/>
+    <path d="M 42 -95 Q 80 -85 95 -45 Q 100 -20 88 0 L 78 -5 Q 82 -25 72 -50 Q 60 -75 38 -82 Z"/>
+    <!-- Fan-pleated skirt (Bharathanatyam costume fan) -->
+    <path d="M -60 35 L -70 130 L -55 138 L -40 50 Z" opacity="0.92"/>
+    <path d="M -40 50 L -42 145 L -22 150 L -18 55 Z" opacity="0.85"/>
+    <path d="M -18 55 L -12 152 L 12 152 L 18 55 Z" opacity="0.9"/>
+    <path d="M 18 55 L 22 150 L 42 145 L 40 50 Z" opacity="0.85"/>
+    <path d="M 40 50 L 55 138 L 70 130 L 60 35 Z" opacity="0.92"/>
+    <!-- Legs in araimandi -->
+    <path d="M -32 152 Q -38 220 -42 280 L -22 282 Q -16 218 -14 152 Z"/>
+    <path d="M 32 152 Q 38 220 42 280 L 22 282 Q 16 218 14 152 Z"/>
+    <!-- Feet -->
+    <ellipse cx="-32" cy="285" rx="14" ry="5"/>
+    <ellipse cx="32" cy="285" rx="14" ry="5"/>
+  </g>
+
+  <!-- Vignette overlay -->
+  <rect width="600" height="800" fill="url(#vignette)"/>
+</svg>
