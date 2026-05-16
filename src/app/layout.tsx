@@ -7,6 +7,8 @@ import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { MobileBottomNav } from "@/components/layout/mobile-bottom-nav";
 import { WhatsAppFab } from "@/components/layout/whatsapp-fab";
+import { SwipeablePage } from "@/components/layout/swipeable-page";
+import { PageTransition } from "@/components/layout/page-transition";
 import { SITE } from "@/lib/site";
 
 const inter = Inter({
@@ -97,6 +99,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      style={{ backgroundColor: "#3a0808" }}
       className={cn(
         "h-full antialiased",
         inter.variable,
@@ -104,10 +107,14 @@ export default function RootLayout({
         tiro.variable,
       )}
     >
-      <body className="min-h-full font-sans bg-ivory text-ink overflow-x-clip">
+      <body className="min-h-full font-sans bg-maroon-900 text-ivory overflow-x-clip">
         <SmoothScrollProvider>
           <SiteHeader />
-          <main>{children}</main>
+          <main className="bg-maroon-900 min-h-screen">
+            <SwipeablePage>
+              <PageTransition>{children}</PageTransition>
+            </SwipeablePage>
+          </main>
           <SiteFooter />
           <MobileBottomNav />
           <WhatsAppFab />

@@ -9,10 +9,10 @@ export const SITE = {
   headquarters: "Kunnamkulam, Thrissur, Kerala",
   headquartersAddress:
     "Krishnanjali Mandir, Pottanikkad Road, near the Town Hall, Kunnamkulam, Thrissur, Kerala — PIN 680503",
-  whatsappNumber: "+91XXXXXXXXXX",
-  whatsappDisplay: "+91 XXXXX XXXXX",
-  phone: "+91 XXXXX XXXXX",
-  email: "krishnanjali1993@gmail.com",
+  whatsappNumber: "+918089206416",
+  whatsappDisplay: "+91 80892 06416",
+  phone: "+91 80892 06416",
+  email: "Krishnanjalidance123@gmail.com",
   url: "https://krishnanjali.in",
   copyrightStartYear: 1993,
 } as const;
