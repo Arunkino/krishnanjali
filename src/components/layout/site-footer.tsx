@@ -5,9 +5,12 @@ import { SITE, SOCIAL, whatsappLink } from "@/lib/site";
 
 const academyLinks = [
   { href: "/academy", label: "Academy" },
+  { href: "/academy#legacy", label: "Our Legacy" },
   { href: "/academy/director", label: "Director" },
   { href: "/academy/art-forms", label: "Art Forms" },
   { href: "/academy/branches", label: "Branches" },
+  { href: "/academy/gallery", label: "Gallery" },
+  { href: "/academy/admissions", label: "Admissions" },
 ];
 
 const collectionsLinks = [

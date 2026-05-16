@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowUpRight, GraduationCap, Sparkles, MapPin } from "lucide-react";
+import { ArrowUpRight, Compass, GraduationCap, Images, MapPin, Sparkles } from "lucide-react";
 import { FadeUp } from "@/components/shared/fade-up";
 import { KolamDivider } from "@/components/shared/kolam-divider";
 import { TempleArchBg } from "@/components/hero/temple-arch-bg";
@@ -45,6 +45,20 @@ const navCards: NavCard[] = [
     title: "Our Branches",
     description: "Five homes across central Kerala — Kunnamkulam to Kizhoor.",
     Icon: MapPin,
+  },
+  {
+    href: "/academy/gallery",
+    number: "IV",
+    title: "Gallery",
+    description: "Moments from four decades of performance and recital.",
+    Icon: Images,
+  },
+  {
+    href: "/academy/admissions",
+    number: "V",
+    title: "Admissions",
+    description: "Begin your journey in classical dance — open to all ages.",
+    Icon: Compass,
   },
 ];
 
@@ -106,11 +120,11 @@ export default function AcademyPage() {
           </FadeUp>
           <FadeUp delay={0.1}>
             <h2 className="text-center font-display mt-4 text-3xl sm:text-4xl md:text-5xl text-maroon-900">
-              Three Doorways
+              Five Doorways
             </h2>
           </FadeUp>
 
-          <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-7">
+          <div className="mt-14 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-7">
             {navCards.map((card, i) => (
               <FadeUp key={card.href} delay={0.2 + i * 0.1}>
                 <Link
