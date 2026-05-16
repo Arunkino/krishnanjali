@@ -20,7 +20,7 @@ const primaryNav: NavItem[] = [
 const drawerNav: NavItem[] = [
   { href: "/", label: "Home" },
   { href: "/academy", label: "Academy" },
-  { href: "/academy/about", label: "Our Legacy" },
+  { href: "/academy#legacy", label: "Our Legacy" },
   { href: "/academy/director", label: "Preethy Sajeevan" },
   { href: "/academy/art-forms", label: "Art Forms" },
   { href: "/academy/branches", label: "Branches" },

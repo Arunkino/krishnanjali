@@ -4,6 +4,7 @@ import { ArrowUpRight, GraduationCap, Sparkles, MapPin } from "lucide-react";
 import { FadeUp } from "@/components/shared/fade-up";
 import { KolamDivider } from "@/components/shared/kolam-divider";
 import { TempleArchBg } from "@/components/hero/temple-arch-bg";
+import { LegacySection } from "@/components/academy/legacy-section";
 import { SITE } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
@@ -92,6 +93,8 @@ export default function AcademyPage() {
           </FadeUp>
         </div>
       </section>
+
+      <LegacySection />
 
       {/* 3 nav cards */}
       <section className="bg-ivory py-20 sm:py-24 md:py-28 px-6">

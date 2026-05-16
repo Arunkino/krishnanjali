@@ -1,7 +1,15 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  async redirects() {
+    return [
+      {
+        source: "/academy/about",
+        destination: "/academy#legacy",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;
